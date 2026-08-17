@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumière Reserve - مطعم الذوق</title>
+<style>
+  :root {
+    color-scheme: light dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background: #faf9f6;
+    color: #1a1c1a;
+    min-height: 100vh;
+    padding: 48px 24px;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1a1c1a; color: #f2f1ee; }
+    .card { background: #2f312f !important; border-color: #3f4945 !important; }
+    .card p { color: #bfc9c4 !important; }
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 40px; }
+  h1 { font-size: 28px; margin: 0 0 8px; color: #004337; }
+  header p { margin: 0; color: #6f7975; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border: 1px solid #e3e2e0;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    border-color: #22695a;
+  }
+  .card h2 {
+    font-size: 16px;
+    margin: 0 0 6px;
+    color: #004337;
+  }
+  .card p {
+    font-size: 13px;
+    margin: 0;
+    color: #3f4945;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Lumière Reserve — مطعم الذوق</h1>
+      <p>نظام إدارة الحجوزات والمطعم</p>
+    </header>
+    <div class="grid">
+      <a class="card" href="login/">
+        <h2>تسجيل الدخول</h2>
+        <p>Login</p>
+      </a>
+      <a class="card" href="login-split/">
+        <h2>تسجيل الدخول (تصميم بديل)</h2>
+        <p>Login Split</p>
+      </a>
+      <a class="card" href="tables/">
+        <h2>الترابيزات</h2>
+        <p>Tables</p>
+      </a>
+      <a class="card" href="new-reservation/">
+        <h2>حجز ترابيزة جديدة</h2>
+        <p>New Reservation</p>
+      </a>
+      <a class="card" href="reservations-schedule/">
+        <h2>الجدول الزمني للحجوزات</h2>
+        <p>Reservations Schedule</p>
+      </a>
+      <a class="card" href="reservations-log/">
+        <h2>سجل الحجوزات</h2>
+        <p>Reservations Log</p>
+      </a>
+      <a class="card" href="menu-management/">
+        <h2>إدارة قائمة الطعام</h2>
+        <p>Menu Management</p>
+      </a>
+      <a class="card" href="waiters-management/">
+        <h2>إدارة الويترز</h2>
+        <p>Waiters Management</p>
+      </a>
+      <a class="card" href="performance-reports/">
+        <h2>تقارير الأداء</h2>
+        <p>Performance Reports</p>
+      </a>
+      <a class="card" href="system-settings/">
+        <h2>إعدادات النظام</h2>
+        <p>System Settings</p>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
