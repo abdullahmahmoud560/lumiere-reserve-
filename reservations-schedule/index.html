@@ -1,0 +1,498 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>مطعم الذوق - الجدول الزمني للحجوزات</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#8fd4c1",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#faf9f6",
+                    "primary-fixed": "#abf0dc",
+                    "surface-dim": "#dbdad7",
+                    "success-soft": "#EAF6EF",
+                    "surface-variant": "#e3e2e0",
+                    "surface-container": "#efeeeb",
+                    "on-primary-fixed": "#002019",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#8ed2bf",
+                    "on-secondary-fixed-variant": "#614000",
+                    "secondary-fixed-dim": "#f6bd62",
+                    "error": "#ba1a1a",
+                    "on-tertiary-container": "#ffb2a1",
+                    "on-secondary-fixed": "#281800",
+                    "primary": "#004337",
+                    "tertiary-container": "#7c4134",
+                    "on-surface": "#1a1c1a",
+                    "tertiary-fixed": "#ffdad3",
+                    "secondary": "#805600",
+                    "inverse-on-surface": "#f2f1ee",
+                    "surface": "#faf9f6",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb4a4",
+                    "on-secondary-container": "#775000",
+                    "on-tertiary-fixed": "#380d05",
+                    "on-background": "#1a1c1a",
+                    "surface-container-high": "#e9e8e5",
+                    "outline": "#6f7975",
+                    "inverse-primary": "#8fd4c1",
+                    "tertiary": "#602b1f",
+                    "primary-container": "#0f5c4d",
+                    "on-error-container": "#93000a",
+                    "background": "#faf9f6",
+                    "outline-variant": "#bfc9c4",
+                    "secondary-container": "#ffc56a",
+                    "surface-container-highest": "#e3e2e0",
+                    "on-tertiary-fixed-variant": "#6f372a",
+                    "alert-soft": "#FFF0EE",
+                    "alert-deep": "#E85C5C",
+                    "success-deep": "#2E9B5B",
+                    "surface-container-low": "#f4f3f1",
+                    "surface-card": "#FFFFFF",
+                    "on-surface-variant": "#3f4945",
+                    "on-error": "#ffffff",
+                    "gold-light": "#FBF3E3",
+                    "surface-tint": "#22695a",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#ffddaf",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#2f312f",
+                    "on-primary-fixed-variant": "#005143"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "section-margin": "48px",
+                    "card-gap": "24px",
+                    "gutter": "24px",
+                    "container-padding": "32px"
+            },
+            "fontFamily": {
+                    "headline-lg": [
+                            "IBM Plex Sans Arabic"
+                    ],
+                    "label-sm": [
+                            "IBM Plex Sans Arabic"
+                    ],
+                    "headline-md": [
+                            "IBM Plex Sans Arabic"
+                    ],
+                    "body-md": [
+                            "IBM Plex Sans Arabic"
+                    ],
+                    "headline-lg-mobile": [
+                            "IBM Plex Sans Arabic"
+                    ],
+                    "body-lg": [
+                            "IBM Plex Sans Arabic"
+                    ],
+                    "display": [
+                            "IBM Plex Sans Arabic"
+                    ],
+                    "label-md": [
+                            "IBM Plex Sans Arabic"
+                    ]
+            },
+            "fontSize": {
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display": [
+                            "40px",
+                            {
+                                    "lineHeight": "52px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "500"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'IBM Plex Sans Arabic', sans-serif; background-color: #FAF9F6; }
+        .shadow-soft { box-shadow: 0 4px 20px rgba(15, 92, 77, 0.05); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: 120px repeat(24, minmax(60px, 1fr));
+            gap: 1px;
+            background-color: #f4f4f4;
+            border-radius: 16px;
+            overflow: hidden;
+        }
+        
+        .timeline-row {
+            display: contents;
+        }
+        
+        .timeline-cell {
+            background-color: #FFFFFF;
+            height: 64px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .timeline-header {
+            background-color: #FAF9F6;
+            height: 48px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #6f7975;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid #e3e2e0;
+        }
+
+        .table-label {
+            background-color: #FAF9F6;
+            font-weight: 600;
+            color: #1a1c1a;
+            justify-content: flex-start;
+            padding-right: 16px;
+            border-right: 1px solid #e3e2e0;
+            z-index: 10;
+        }
+
+        .reservation-block {
+            position: absolute;
+            top: 8px;
+            bottom: 8px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            padding: 0 12px;
+            color: white;
+            font-size: 12px;
+            font-weight: 500;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            z-index: 5;
+        }
+
+        .reservation-block:hover {
+            filter: brightness(1.1);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(15, 92, 77, 0.2);
+        }
+
+        .status-confirmed { background-color: #0F5C4D; }
+        .status-seated { background-color: #2E9B5B; }
+        .status-vip { background-color: #ffc56a; color: #614000; }
+        
+        .current-time-line {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #f6bd62;
+            z-index: 20;
+            pointer-events: none;
+        }
+        
+        .current-time-indicator {
+            position: absolute;
+            top: -24px;
+            transform: translateX(50%);
+            background-color: #f6bd62;
+            color: #614000;
+            font-size: 10px;
+            font-weight: 600;
+            padding: 4px 8px;
+            border-radius: 4px;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background flex h-screen overflow-hidden antialiased">
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col bg-surface border-l border-outline-variant shadow-sm w-64 h-full z-40 flex-shrink-0">
+<div class="p-gutter flex flex-col items-center border-b border-outline-variant/50">
+<div class="w-16 h-16 rounded-full bg-primary-container flex items-center justify-center mb-4 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A minimalist logo for a premium restaurant named 'مطعم الذوق', featuring stylized Arabic calligraphy in deep forest green and subtle champagne gold, set against a pristine white background. The design is elegant, modern, and embodies high-end hospitality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhezx0wldgri38LU0O_OgqWuO4xdgTwLx2iyF2zBqP8bQlBvZi7B2zBYspHuLn8gnH-EjlKVK8yvwh6xyqL1KUeyktYTKEDFNFBaGud63nMC2f8BALa_To1M18eBD_koWx1OLg9NEsAeN3y1tneq_zVAnAnbemFoPIxPRx5M5scg-OIVBt3PZRALIl9dv8exAr77Z1oYIg5IQrRYbvYmgEKbjBREwE1xYxxLXXkMx1mDwrgMBz3cT8Qw">
+</div>
+<h1 class="font-headline-md text-headline-md text-primary font-bold">مطعم الذوق</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">إدارة الحجوزات</p>
+</div>
+<div class="flex-1 overflow-y-auto py-6 px-4 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-xl font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">dashboard</span>
+                لوحة التحكم
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-xl font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">table_restaurant</span>
+                الترابيزات
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary-container rounded-xl font-bold font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">event_available</span>
+                الحجوزات
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-xl font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">cooking</span>
+                المطبخ
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-xl font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+                الإعدادات
+            </a>
+</div>
+<div class="p-4 border-t border-outline-variant/50">
+<a class="flex items-center gap-3 px-4 py-3 text-error hover:bg-error-container/20 transition-colors rounded-xl font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">logout</span>
+                تسجيل الخروج
+            </a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-full overflow-hidden relative">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center h-20 px-container-padding bg-surface-bright border-b border-outline-variant/30 shrink-0 z-30">
+<div class="flex items-center gap-4">
+<h2 class="font-headline-lg text-headline-lg text-on-background">الجدول الزمني للحجوزات</h2>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container-low rounded-full px-4 py-2 border border-outline-variant/30 focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-all">
+<span class="material-symbols-outlined text-on-surface-variant ml-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md font-body-md text-on-surface w-64 placeholder:text-on-surface-variant/60" placeholder="البحث عن حجز أو ضيف..." type="text">
+</div>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-high flex items-center justify-center transition-colors text-on-surface-variant relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error"></span>
+</button>
+<div class="flex items-center gap-3 border-r border-outline-variant/30 pr-6">
+<div class="text-left hidden sm:block">
+<p class="font-label-md text-label-md font-bold text-on-background">أحمد حسن</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">مدير الصالة</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a Middle Eastern male restaurant manager in a crisp white shirt and dark tailored vest, set against a soft, blurred restaurant background with warm lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5ydZiK7Ficz2ZkJePmcoCBR1P3VdLinqEJ0ziOmZK_Ofwp_p9zTksajeEGs3qSiy2mdew-DH135d_fv2wlTZOPoyXBZNwbxzbPRBDUvNmqSlbfXhuTKQeqX28BoLTssPSz4We1uWMBz1SR93MivDsvvtvfVAW6VxvPGlbsZTMaMmWBwWkLu1rP2K1lDqYmLq5Si0cuJb0bbnINsuuZWCCDmzaHlXrvRhL6FHJFpCpqVRMZ0kdZC2RDg">
+</div>
+</div>
+</div>
+</header>
+<!-- Canvas -->
+<div class="flex-1 overflow-auto p-container-padding pb-32 md:pb-container-padding hide-scrollbar">
+<!-- Filters & Actions -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-card-gap">
+<div class="flex gap-3 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 hide-scrollbar">
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-card rounded-lg border border-outline-variant text-on-surface font-label-md text-label-md shadow-sm whitespace-nowrap hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary">calendar_today</span>
+                        اليوم: ١٥ مايو
+                        <span class="material-symbols-outlined text-on-surface-variant">arrow_drop_down</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-card rounded-lg border border-outline-variant text-on-surface font-label-md text-label-md shadow-sm whitespace-nowrap hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary">schedule</span>
+                        الوردية المسائية
+                        <span class="material-symbols-outlined text-on-surface-variant">arrow_drop_down</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-card rounded-lg border border-outline-variant text-on-surface font-label-md text-label-md shadow-sm whitespace-nowrap hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary">filter_list</span>
+                        فلاتر
+                    </button>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 px-6 py-3 bg-transparent border border-secondary text-secondary rounded-lg font-label-md text-label-md font-bold hover:bg-secondary/5 transition-colors">
+                        حجز سريع
+                    </button>
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 px-6 py-3 bg-primary text-on-primary rounded-lg font-label-md text-label-md font-bold shadow-md hover:bg-primary-container hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">add</span>
+                        حجز جديد
+                    </button>
+</div>
+</div>
+<!-- Timeline Container -->
+<div class="bg-surface-card rounded-2xl shadow-soft border border-outline-variant/30 overflow-hidden">
+<div class="p-6 overflow-x-auto hide-scrollbar relative">
+<!-- Timeline Grid -->
+<div class="timeline-grid min-w-[1200px]">
+<!-- Header Row -->
+<div class="timeline-row">
+<div class="timeline-header table-label sticky right-0">الترابيزة</div>
+<!-- Hours 12PM to 11PM -->
+<div class="timeline-header">١٢:٠٠</div><div class="timeline-header">١٢:٣٠</div>
+<div class="timeline-header">١:٠٠</div><div class="timeline-header">١:٣٠</div>
+<div class="timeline-header">٢:٠٠</div><div class="timeline-header">٢:٣٠</div>
+<div class="timeline-header">٣:٠٠</div><div class="timeline-header">٣:٣٠</div>
+<div class="timeline-header">٤:٠٠</div><div class="timeline-header">٤:٣٠</div>
+<div class="timeline-header">٥:٠٠</div><div class="timeline-header">٥:٣٠</div>
+<div class="timeline-header">٦:٠٠</div><div class="timeline-header">٦:٣٠</div>
+<div class="timeline-header">٧:٠٠</div><div class="timeline-header">٧:٣٠</div>
+<div class="timeline-header">٨:٠٠</div><div class="timeline-header">٨:٣٠</div>
+<div class="timeline-header">٩:٠٠</div><div class="timeline-header">٩:٣٠</div>
+<div class="timeline-header">١٠:٠٠</div><div class="timeline-header">١٠:٣٠</div>
+<div class="timeline-header">١١:٠٠</div><div class="timeline-header">١١:٣٠</div>
+</div>
+<!-- Current Time Indicator Line (Absolute positioned over the grid) -->
+<div class="absolute top-[48px] bottom-0" style="right: 380px; width: 2px; background-color: #f6bd62; z-index: 20; pointer-events: none;">
+<div class="current-time-indicator">الآن ٧:١٥</div>
+</div>
+<!-- Row 1: VIP Table -->
+<div class="timeline-row">
+<div class="timeline-cell table-label sticky right-0">
+<div class="flex flex-col">
+<span class="font-label-md font-bold">تراس ١ (VIP)</span>
+<span class="font-label-sm text-on-surface-variant font-normal">٤ أشخاص</span>
+</div>
+</div>
+<!-- 24 empty cells for grid lines -->
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<!-- Reservations Overlay -->
+<div class="reservation-block status-vip" style="right: calc(120px + (60px * 14)); width: calc(60px * 4);">
+<span class="material-symbols-outlined text-[14px] ml-1">star</span>
+                                عائلة المحمدي - ٤ أشخاص
+                            </div>
+</div>
+<!-- Row 2 -->
+<div class="timeline-row">
+<div class="timeline-cell table-label sticky right-0">
+<div class="flex flex-col">
+<span class="font-label-md font-bold">تراس ٢</span>
+<span class="font-label-sm text-on-surface-variant font-normal">٢ أشخاص</span>
+</div>
+</div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="reservation-block status-seated" style="right: calc(120px + (60px * 13)); width: calc(60px * 3);">
+<span class="material-symbols-outlined text-[14px] ml-1">restaurant</span>
+                                أ. خالد - جالس
+                            </div>
+<div class="reservation-block status-confirmed" style="right: calc(120px + (60px * 18)); width: calc(60px * 3.5);">
+                                د. سارة - مؤكد
+                            </div>
+</div>
+<!-- Row 3 -->
+<div class="timeline-row">
+<div class="timeline-cell table-label sticky right-0">
+<div class="flex flex-col">
+<span class="font-label-md font-bold">صالة رئيسية ١</span>
+<span class="font-label-sm text-on-surface-variant font-normal">٦ أشخاص</span>
+</div>
+</div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div><div class="timeline-cell"></div>
+<div class="reservation-block status-confirmed" style="right: calc(120px + (60px * 16)); width: calc(60px * 5);">
+                                شركة التقنية - اجتماع عمل
+                            </div>
+</div>
+</div>
+</div>
+<!-- Legend -->
+<div class="bg-surface-container-lowest border-t border-outline-variant/30 p-4 flex gap-6 items-center justify-center">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">مؤكد</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-success-deep"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">جالس الآن</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-secondary-container"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">VIP</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface shadow-[0_-4px_20px_rgba(15,92,77,0.15)] pb-safe rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-primary-container/20 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm mt-1">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-primary-container/20 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-sm text-label-sm mt-1">الجداول</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-2 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="font-label-sm text-label-sm font-bold mt-1">الحجوزات</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-primary-container/20 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">more_horiz</span>
+<span class="font-label-sm text-label-sm mt-1">المزيد</span>
+</a>
+</nav>
+</body></html>

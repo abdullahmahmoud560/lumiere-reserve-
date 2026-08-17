@@ -1,0 +1,384 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>مطعم الذوق - تقارير الأداء</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#8fd4c1",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#faf9f6",
+                        "primary-fixed": "#abf0dc",
+                        "surface-dim": "#dbdad7",
+                        "success-soft": "#EAF6EF",
+                        "surface-variant": "#e3e2e0",
+                        "surface-container": "#efeeeb",
+                        "on-primary-fixed": "#002019",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#8ed2bf",
+                        "on-secondary-fixed-variant": "#614000",
+                        "secondary-fixed-dim": "#f6bd62",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#ffb2a1",
+                        "on-secondary-fixed": "#281800",
+                        "primary": "#004337",
+                        "tertiary-container": "#7c4134",
+                        "on-surface": "#1a1c1a",
+                        "tertiary-fixed": "#ffdad3",
+                        "secondary": "#805600",
+                        "inverse-on-surface": "#f2f1ee",
+                        "surface": "#faf9f6",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb4a4",
+                        "on-secondary-container": "#775000",
+                        "on-tertiary-fixed": "#380d05",
+                        "on-background": "#1a1c1a",
+                        "surface-container-high": "#e9e8e5",
+                        "outline": "#6f7975",
+                        "inverse-primary": "#8fd4c1",
+                        "tertiary": "#602b1f",
+                        "primary-container": "#0f5c4d",
+                        "on-error-container": "#93000a",
+                        "background": "#faf9f6",
+                        "outline-variant": "#bfc9c4",
+                        "secondary-container": "#ffc56a",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-tertiary-fixed-variant": "#6f372a",
+                        "alert-soft": "#FFF0EE",
+                        "alert-deep": "#E85C5C",
+                        "success-deep": "#2E9B5B",
+                        "surface-container-low": "#f4f3f1",
+                        "surface-card": "#FFFFFF",
+                        "on-surface-variant": "#3f4945",
+                        "on-error": "#ffffff",
+                        "gold-light": "#FBF3E3",
+                        "surface-tint": "#22695a",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffddaf",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#2f312f",
+                        "on-primary-fixed-variant": "#005143"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "section-margin": "48px",
+                        "card-gap": "24px",
+                        "gutter": "24px",
+                        "container-padding": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["IBM Plex Sans Arabic"],
+                        "label-sm": ["IBM Plex Sans Arabic"],
+                        "headline-md": ["IBM Plex Sans Arabic"],
+                        "body-md": ["IBM Plex Sans Arabic"],
+                        "headline-lg-mobile": ["IBM Plex Sans Arabic"],
+                        "body-lg": ["IBM Plex Sans Arabic"],
+                        "display": ["IBM Plex Sans Arabic"],
+                        "label-md": ["IBM Plex Sans Arabic"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #faf9f6; color: #1a1c1a; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .soft-shadow {
+            box-shadow: 0 4px 20px rgba(15, 92, 77, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex font-body-md text-body-md bg-background overflow-x-hidden">
+<!-- SideNavBar (Web) -->
+<aside class="hidden md:flex flex-col fixed right-0 top-0 h-screen w-64 border-l border-outline-variant bg-surface shadow-sm z-40 overflow-y-auto font-headline-md text-headline-md font-body-md text-body-md p-gutter">
+<div class="mb-8 flex flex-col items-center">
+<div class="w-16 h-16 rounded-full bg-surface-variant mb-4 overflow-hidden">
+<img alt="شعار مطعم الذوق" class="w-full h-full object-cover" data-alt="A minimalist vector logo of a stylized elegant plate and fork, utilizing thin champagne gold lines on a clean white background. The design is highly sophisticated, intended for a premium high-end restaurant management SaaS application. Soft lighting enhances the pristine feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaoJ9SvenH8tw1DvBlgyVIq9fwfJOJzJaBxY2jVyWYNSK5n3NJ2x6972a0zrVZgroeLCck4Dhdftni30itdj9z4VyeNe2rcQVxtyp0xUukTLe6lRN8-9rIAwR0m_3pvTKZ74_5MIlr8d6aPsTXpTUPtiiM3tYP3yGwq-o6XLwkLhMVi1pnly2MmvtttdUeRG7mECNLXHO89K06nDYl-rZSxvMzI0c1EVqk4zyTsfhvv0-vWCIZxrftEA">
+</div>
+<h1 class="font-headline-md text-headline-md text-primary font-bold">مطعم الذوق</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">إدارة الحجوزات</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary-container rounded-xl font-bold active:scale-95 duration-150 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span>لوحة التحكم</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors hover:bg-surface-container-high transition-all active:scale-95 duration-150 transition-transform rounded-xl" href="#">
+<span class="material-symbols-outlined">table_restaurant</span>
+<span>الترابيزات</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors hover:bg-surface-container-high transition-all active:scale-95 duration-150 transition-transform rounded-xl" href="#">
+<span class="material-symbols-outlined">event_available</span>
+<span>الحجوزات</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors hover:bg-surface-container-high transition-all active:scale-95 duration-150 transition-transform rounded-xl" href="#">
+<span class="material-symbols-outlined">cooking</span>
+<span>المطبخ</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors hover:bg-surface-container-high transition-all active:scale-95 duration-150 transition-transform rounded-xl" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>الإعدادات</span>
+</a>
+</nav>
+<div class="mt-auto pt-4 border-t border-surface-variant">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>تسجيل الخروج</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Wrapper -->
+<div class="flex-1 flex flex-col md:mr-64 w-full min-h-screen">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center h-20 px-container-padding bg-surface-bright flat no shadows font-label-md text-label-md font-body-md text-body-md sticky top-0 z-30">
+<div class="md:hidden flex items-center">
+<h1 class="font-headline-md text-headline-md text-primary font-bold">مطعم الذوق</h1>
+</div>
+<div class="hidden md:flex items-center gap-6">
+<!-- Navigation links for desktop header if needed, omitted here to favor SideNav for navigation -->
+<span class="text-primary font-bold border-b-2 border-primary py-2 cursor-pointer transition-colors duration-200">التقارير</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors duration-200 hover:bg-surface-container-high">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors duration-200 hover:bg-surface-container-high">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="flex items-center gap-3 pl-4 border-l border-surface-variant">
+<div class="hidden sm:block text-left">
+<p class="font-label-md text-label-md text-on-surface">أحمد حسن</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">مدير المطعم</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden border-2 border-surface-container">
+<img alt="أحمد حسن - ويتر" class="w-full h-full object-cover" data-alt="A professional headshot of a Middle Eastern male restaurant manager in a crisp white shirt, softly lit in a bright, modern office space. The photography is clean, sharp, and high-key, suitable for a premium corporate avatar. The background is a blurred bright white wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgF4ALWpUv0nXZfbHOOZgX9FfkeWr2I-qqFOPBlZjbIz18lj9Nnj6EUNxLD8J2pnscL0oyHLziB88eX0cN0HOtB7gnx4WI75lBW-kdJzsV83TiUg2Zc0ZaH898-h3UTknhlLpNhiKiFDsapinKWo2UgsR2_n25nkLldO_1DZTe3vW0WUBm-uCwONzW-HWmFmg7TlXTYV3Fyi7YNTCF6RsLKqeWySz1qy754tudtuhzPn6A18zcIMynFQ">
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 p-container-padding pt-8 pb-32 md:pb-12 max-w-[1600px] mx-auto w-full">
+<header class="mb-section-margin flex justify-between items-end flex-wrap gap-4">
+<div>
+<h2 class="font-display text-display text-on-surface">تقارير الأداء</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">نظرة عامة على أداء المطعم اليوم</p>
+</div>
+<div class="flex gap-3">
+<button class="h-12 px-6 rounded-xl border border-secondary text-secondary font-label-md text-label-md hover:bg-gold-light transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+                        تحديد الفترة
+                    </button>
+<button class="h-12 px-6 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-colors shadow-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                        تصدير التقرير
+                    </button>
+</div>
+</header>
+<!-- Summary Cards Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap mb-section-margin">
+<!-- Revenue Card -->
+<div class="bg-surface-card rounded-xl p-6 soft-shadow flex flex-col justify-between hover:border-primary border border-transparent transition-all h-full relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-success-soft rounded-full opacity-50 group-hover:scale-110 transition-transform"></div>
+<div>
+<div class="flex justify-between items-start mb-4 relative z-10">
+<div class="w-12 h-12 rounded-xl bg-success-soft text-success-deep flex items-center justify-center">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="font-label-sm text-label-sm text-success-deep bg-success-soft px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                                +12%
+                            </span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant relative z-10">إجمالي الإيرادات (اليوم)</p>
+</div>
+<div class="mt-4 relative z-10">
+<p class="font-headline-lg text-headline-lg text-on-surface font-bold">45,200 <span class="font-body-md text-body-md text-on-surface-variant font-normal">ج.م</span></p>
+</div>
+</div>
+<!-- Covers Card -->
+<div class="bg-surface-card rounded-xl p-6 soft-shadow flex flex-col justify-between hover:border-primary border border-transparent transition-all h-full relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-gold-light rounded-full opacity-50 group-hover:scale-110 transition-transform"></div>
+<div>
+<div class="flex justify-between items-start mb-4 relative z-10">
+<div class="w-12 h-12 rounded-xl bg-gold-light text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<span class="font-label-sm text-label-sm text-success-deep bg-success-soft px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                                +5%
+                            </span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant relative z-10">إجمالي الضيوف (Covers)</p>
+</div>
+<div class="mt-4 relative z-10">
+<p class="font-headline-lg text-headline-lg text-on-surface font-bold">342</p>
+</div>
+</div>
+<!-- Average Check Card -->
+<div class="bg-surface-card rounded-xl p-6 soft-shadow flex flex-col justify-between hover:border-primary border border-transparent transition-all h-full relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-surface-container rounded-full opacity-50 group-hover:scale-110 transition-transform"></div>
+<div>
+<div class="flex justify-between items-start mb-4 relative z-10">
+<div class="w-12 h-12 rounded-xl bg-surface-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<span class="font-label-sm text-label-sm text-error bg-alert-soft px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_down</span>
+                                -2%
+                            </span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant relative z-10">متوسط الشيك</p>
+</div>
+<div class="mt-4 relative z-10">
+<p class="font-headline-lg text-headline-lg text-on-surface font-bold">132 <span class="font-body-md text-body-md text-on-surface-variant font-normal">ج.م</span></p>
+</div>
+</div>
+<!-- Table Turnover Card -->
+<div class="bg-surface-card rounded-xl p-6 soft-shadow flex flex-col justify-between hover:border-primary border border-transparent transition-all h-full relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-success-soft rounded-full opacity-50 group-hover:scale-110 transition-transform"></div>
+<div>
+<div class="flex justify-between items-start mb-4 relative z-10">
+<div class="w-12 h-12 rounded-xl bg-success-soft text-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined">published_with_changes</span>
+</div>
+<span class="font-label-sm text-label-sm text-success-deep bg-success-soft px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                                +8%
+                            </span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant relative z-10">معدل دوران الترابيزات</p>
+</div>
+<div class="mt-4 relative z-10">
+<p class="font-headline-lg text-headline-lg text-on-surface font-bold">1.4 <span class="font-body-md text-body-md text-on-surface-variant font-normal">مرة / ساعة</span></p>
+</div>
+</div>
+</div>
+<!-- Charts Section -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-card-gap mb-section-margin">
+<!-- Main Chart (Revenue Trend) -->
+<div class="lg:col-span-2 bg-surface-card rounded-xl p-6 soft-shadow flex flex-col">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">اتجاه الإيرادات</h3>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-lg font-label-sm text-label-sm text-on-surface-variant cursor-pointer hover:bg-surface-variant transition-colors">أسبوع</span>
+<span class="px-3 py-1 bg-primary text-on-primary rounded-lg font-label-sm text-label-sm cursor-pointer shadow-sm">شهر</span>
+</div>
+</div>
+<div class="flex-1 bg-surface-container-lowest border border-surface-container rounded-lg relative overflow-hidden min-h-[300px] flex items-end p-4">
+<!-- Simulated Bar Chart using divs -->
+<div class="w-full h-full flex items-end justify-between gap-2 px-2">
+<div class="w-full bg-primary-fixed-dim rounded-t-sm h-[40%] hover:bg-primary transition-colors cursor-pointer relative group">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-surface-card px-2 py-1 rounded shadow-sm opacity-0 group-hover:opacity-100 transition-opacity font-label-sm text-label-sm pointer-events-none border border-surface-container whitespace-nowrap z-10">
+                                    12,000 ج.م
+                                </div>
+</div>
+<div class="w-full bg-primary-fixed-dim rounded-t-sm h-[60%] hover:bg-primary transition-colors cursor-pointer relative group"></div>
+<div class="w-full bg-primary-fixed-dim rounded-t-sm h-[45%] hover:bg-primary transition-colors cursor-pointer relative group"></div>
+<div class="w-full bg-primary-fixed-dim rounded-t-sm h-[80%] hover:bg-primary transition-colors cursor-pointer relative group"></div>
+<div class="w-full bg-primary-container rounded-t-sm h-[100%] hover:bg-primary transition-colors cursor-pointer relative group"></div>
+<div class="w-full bg-primary-fixed-dim rounded-t-sm h-[75%] hover:bg-primary transition-colors cursor-pointer relative group"></div>
+<div class="w-full bg-primary-fixed-dim rounded-t-sm h-[50%] hover:bg-primary transition-colors cursor-pointer relative group"></div>
+</div>
+</div>
+<div class="flex justify-between mt-2 font-label-sm text-label-sm text-on-surface-variant px-4">
+<span>السبت</span><span>الأحد</span><span>الإثنين</span><span>الثلاثاء</span><span>الأربعاء</span><span>الخميس</span><span>الجمعة</span>
+</div>
+</div>
+<!-- Secondary Chart (Peak Hours) -->
+<div class="bg-surface-card rounded-xl p-6 soft-shadow flex flex-col">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">ساعات الذروة</h3>
+<span class="material-symbols-outlined text-on-surface-variant">more_vert</span>
+</div>
+<div class="flex-1 flex flex-col justify-center gap-4">
+<!-- Heatmap style rows -->
+<div class="flex items-center gap-3">
+<span class="w-16 font-label-sm text-label-sm text-on-surface-variant text-left">12:00 PM</span>
+<div class="flex-1 h-8 bg-surface-container rounded-lg overflow-hidden flex">
+<div class="w-[30%] bg-gold-light h-full border-r border-surface-card"></div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-16 font-label-sm text-label-sm text-on-surface-variant text-left">02:00 PM</span>
+<div class="flex-1 h-8 bg-surface-container rounded-lg overflow-hidden flex">
+<div class="w-[85%] bg-secondary-container h-full border-r border-surface-card"></div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-16 font-label-sm text-label-sm text-on-surface-variant text-left">05:00 PM</span>
+<div class="flex-1 h-8 bg-surface-container rounded-lg overflow-hidden flex">
+<div class="w-[45%] bg-gold-light h-full border-r border-surface-card"></div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-16 font-label-sm text-label-sm text-on-surface-variant text-left">08:00 PM</span>
+<div class="flex-1 h-8 bg-surface-container rounded-lg overflow-hidden flex">
+<div class="w-[100%] bg-error-container h-full border-r border-surface-card relative">
+<div class="absolute inset-0 bg-alert-deep opacity-20"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-16 font-label-sm text-label-sm text-on-surface-variant text-left">10:00 PM</span>
+<div class="flex-1 h-8 bg-surface-container rounded-lg overflow-hidden flex">
+<div class="w-[60%] bg-secondary-container h-full border-r border-surface-card"></div>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container flex justify-center gap-4 font-label-sm text-label-sm">
+<div class="flex items-center gap-1 text-on-surface-variant"><span class="w-3 h-3 rounded-full bg-gold-light inline-block"></span> هادئ</div>
+<div class="flex items-center gap-1 text-on-surface-variant"><span class="w-3 h-3 rounded-full bg-secondary-container inline-block"></span> متوسط</div>
+<div class="flex items-center gap-1 text-on-surface-variant"><span class="w-3 h-3 rounded-full bg-error-container inline-block"></span> مزدحم</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface pb-safe bg-surface shadow-[0_-4px_20px_rgba(15,92,77,0.15)] shadow-lg docked full-width bottom-0 rounded-t-xl md:hidden">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-2 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-sm text-label-sm mt-1">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-primary-container/20 active:scale-90 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined text-[24px]">grid_view</span>
+<span class="font-label-sm text-label-sm mt-1">الجداول</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-primary-container/20 active:scale-90 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined text-[24px]">calendar_today</span>
+<span class="font-label-sm text-label-sm mt-1">الحجوزات</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-primary-container/20 active:scale-90 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined text-[24px]">more_horiz</span>
+<span class="font-label-sm text-label-sm mt-1">المزيد</span>
+</a>
+</nav>
+</body></html>

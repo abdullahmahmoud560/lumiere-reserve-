@@ -1,0 +1,411 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>إدارة قائمة الطعام - مطعم الذوق</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed-dim": "#8fd4c1",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-bright": "#faf9f6",
+                      "primary-fixed": "#abf0dc",
+                      "surface-dim": "#dbdad7",
+                      "success-soft": "#EAF6EF",
+                      "surface-variant": "#e3e2e0",
+                      "surface-container": "#efeeeb",
+                      "on-primary-fixed": "#002019",
+                      "on-secondary": "#ffffff",
+                      "on-primary-container": "#8ed2bf",
+                      "on-secondary-fixed-variant": "#614000",
+                      "secondary-fixed-dim": "#f6bd62",
+                      "error": "#ba1a1a",
+                      "on-tertiary-container": "#ffb2a1",
+                      "on-secondary-fixed": "#281800",
+                      "primary": "#004337",
+                      "tertiary-container": "#7c4134",
+                      "on-surface": "#1a1c1a",
+                      "tertiary-fixed": "#ffdad3",
+                      "secondary": "#805600",
+                      "inverse-on-surface": "#f2f1ee",
+                      "surface": "#faf9f6",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb4a4",
+                      "on-secondary-container": "#775000",
+                      "on-tertiary-fixed": "#380d05",
+                      "on-background": "#1a1c1a",
+                      "surface-container-high": "#e9e8e5",
+                      "outline": "#6f7975",
+                      "inverse-primary": "#8fd4c1",
+                      "tertiary": "#602b1f",
+                      "primary-container": "#0f5c4d",
+                      "on-error-container": "#93000a",
+                      "background": "#faf9f6",
+                      "outline-variant": "#bfc9c4",
+                      "secondary-container": "#ffc56a",
+                      "surface-container-highest": "#e3e2e0",
+                      "on-tertiary-fixed-variant": "#6f372a",
+                      "alert-soft": "#FFF0EE",
+                      "alert-deep": "#E85C5C",
+                      "success-deep": "#2E9B5B",
+                      "surface-container-low": "#f4f3f1",
+                      "surface-card": "#FFFFFF",
+                      "on-surface-variant": "#3f4945",
+                      "on-error": "#ffffff",
+                      "gold-light": "#FBF3E3",
+                      "surface-tint": "#22695a",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed": "#ffddaf",
+                      "error-container": "#ffdad6",
+                      "inverse-surface": "#2f312f",
+                      "on-primary-fixed-variant": "#005143"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "section-margin": "48px",
+                      "card-gap": "24px",
+                      "gutter": "24px",
+                      "container-padding": "32px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "label-sm": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "headline-md": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "body-md": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "headline-lg-mobile": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "body-lg": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "display": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "label-md": [
+                              "IBM Plex Sans Arabic"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display": [
+                              "40px",
+                              {
+                                      "lineHeight": "52px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #faf9f6;
+            color: #1a1c1a;
+        }
+        
+        /* Premium Card Shadow */
+        .premium-shadow {
+            box-shadow: 0 4px 20px rgba(15, 92, 77, 0.05);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(15, 92, 77, 0.08);
+            border-color: #0f5c4d;
+        }
+        
+        /* Hide scrollbar for clean look */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf9f6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #bfc9c4;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6f7975;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased overflow-x-hidden selection:bg-primary-container selection:text-white">
+<!-- Mobile Top Bar & Nav Shell Rules: TopAppBar on Web, BottomNavBar on Mobile -->
+<!-- TopAppBar (Web Only) -->
+<header class="hidden md:flex justify-between items-center h-20 px-container-padding mr-64 bg-surface-bright dark:bg-background docked top-0 full-width z-30 sticky">
+<div class="flex items-center gap-6">
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed font-bold tracking-tight">إدارة القائمة</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="settings" style="font-variation-settings: 'FILL' 0;">settings</span>
+</button>
+<div class="h-8 w-px bg-outline-variant mx-2"></div>
+<div class="flex items-center gap-3 cursor-pointer hover:bg-surface-container-high p-1.5 rounded-full pr-4 transition-colors">
+<span class="font-label-md text-label-md text-on-surface">أحمد حسن</span>
+<img alt="أحمد حسن - ويتر" class="w-10 h-10 rounded-full object-cover border-2 border-surface" data-alt="A sophisticated close-up portrait of a professional front-of-house manager, soft warm lighting, high-end hospitality environment, premium luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAi8UYK2W4ZzCuE7gDFCLq2FuU6AlGqW6ywwnRSr_1JdSuj5-hUQ0rqYAdcAx35ONT_TmIWbF6sZ7FQBlaZPztZXrw2cDd5d9UgKIx3KykdDEjIVg0c3Yl3VG-FmexGICXBIjaUQn7j2ivIc12LntXbBC5_7288urNAZfSoTB9wQvVO-doRlpBDa5Udjr476tl4SqRmOxHQynDOXpfnzjQz8vykZKn3gaxpmMptAsA_lNcrkTxPLMKWWw">
+</div>
+</div>
+</header>
+<!-- SideNavBar (Web Only) -->
+<nav class="hidden md:flex fixed right-0 top-0 h-screen flex-col p-gutter z-40 overflow-y-auto docked right-0 h-full w-64 border-l border-outline-variant bg-surface dark:bg-inverse-surface shadow-sm">
+<div class="flex items-center gap-4 mb-10 px-4 mt-2">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-on-primary-container text-2xl" data-icon="restaurant" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed font-bold">مطعم الذوق</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">إدارة الحجوزات</p>
+</div>
+</div>
+<ul class="flex flex-col gap-2 flex-grow">
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-lowest transition-all rounded-xl active:scale-95 duration-150 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard" style="font-variation-settings: 'FILL' 0;">dashboard</span>
+<span class="font-body-md text-body-md">لوحة التحكم</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-lowest transition-all rounded-xl active:scale-95 duration-150 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="table_restaurant" style="font-variation-settings: 'FILL' 0;">table_restaurant</span>
+<span class="font-body-md text-body-md">الترابيزات</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-lowest transition-all rounded-xl active:scale-95 duration-150 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="event_available" style="font-variation-settings: 'FILL' 0;">event_available</span>
+<span class="font-body-md text-body-md">الحجوزات</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary-container rounded-xl font-bold active:scale-95 duration-150 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="cooking" style="font-variation-settings: 'FILL' 1;">cooking</span>
+<span class="font-body-md text-body-md">المطبخ</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-lowest transition-all rounded-xl active:scale-95 duration-150 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="settings" style="font-variation-settings: 'FILL' 0;">settings</span>
+<span class="font-body-md text-body-md">الإعدادات</span>
+</a>
+</li>
+</ul>
+<div class="mt-auto pt-4 border-t border-outline-variant">
+<a class="flex items-center gap-3 px-4 py-3 text-error hover:bg-error-container/20 transition-all rounded-xl active:scale-95 duration-150 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="logout" style="font-variation-settings: 'FILL' 0;">logout</span>
+<span class="font-body-md text-body-md">تسجيل الخروج</span>
+</a>
+</div>
+</nav>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface pb-safe docked full-width bottom-0 rounded-t-xl shadow-[0_-4px_20px_rgba(15,92,77,0.15)] shadow-lg">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-primary-container/20 active:scale-90 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" data-icon="home" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-sm text-label-sm">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-primary-container/20 active:scale-90 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" data-icon="grid_view" style="font-variation-settings: 'FILL' 0;">grid_view</span>
+<span class="font-label-sm text-label-sm">الجداول</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-primary-container/20 active:scale-90 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" data-icon="calendar_today" style="font-variation-settings: 'FILL' 0;">calendar_today</span>
+<span class="font-label-sm text-label-sm">الحجوزات</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-2 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" data-icon="more_horiz" style="font-variation-settings: 'FILL' 1;">more_horiz</span>
+<span class="font-label-sm text-label-sm">المزيد</span>
+</a>
+</nav>
+<!-- Main Content Area -->
+<main class="md:mr-64 pt-6 md:pt-0 pb-32 md:pb-12 px-4 md:px-container-padding max-w-[1600px] mx-auto min-h-screen">
+<!-- Mobile Header -->
+<div class="md:hidden flex justify-between items-center mb-8 mt-2">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold">إدارة القائمة</h1>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-surface premium-shadow">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="A sophisticated close-up portrait of a professional front-of-house manager, soft warm lighting, high-end hospitality environment, premium luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxkw38CWkAaNJFq0aSTABzu1opHJ0KS2aifyTL1G8gSFl5iyXEo1_34c91j_f3i8a55HVb_2N1x5MxCO4uBNF2lN78ohLj9UuvqKjiTcahgTiv2IUP1yY2fWuK2nOeCkHwAYAdhA7IavqgQO9gphXxa8jS0itL00VmqtRqafuNGh3kI9LaoWsXkTbSPxkYA26I_hyvrrkegnDsyJ8FIDT8LvJddDOd8CdzD4Yj6mdX-9RV5p22MsBU4w">
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
+<!-- Category Tabs (Bento Style) -->
+<div class="flex flex-wrap gap-2 w-full md:w-auto">
+<button class="px-6 py-2.5 rounded-full bg-primary text-white font-label-md text-label-md premium-shadow transition-transform active:scale-95">
+                    الكل
+                </button>
+<button class="px-6 py-2.5 rounded-full bg-surface-card text-on-surface font-label-md text-label-md border border-outline-variant hover:border-primary/50 transition-all active:scale-95">
+                    المقبلات
+                </button>
+<button class="px-6 py-2.5 rounded-full bg-surface-card text-on-surface font-label-md text-label-md border border-outline-variant hover:border-primary/50 transition-all active:scale-95">
+                    الأطباق الرئيسية
+                </button>
+<button class="px-6 py-2.5 rounded-full bg-surface-card text-on-surface font-label-md text-label-md border border-outline-variant hover:border-primary/50 transition-all active:scale-95">
+                    الحلويات
+                </button>
+</div>
+<!-- Add Button -->
+<button class="flex items-center gap-2 px-6 py-3 bg-primary-container text-white rounded-xl hover:bg-primary transition-colors premium-shadow w-full md:w-auto justify-center group active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[20px] group-hover:rotate-90 transition-transform duration-300" data-icon="add" style="font-variation-settings: 'FILL' 0;">add</span>
+<span class="font-label-md text-label-md font-bold">إضافة طبق جديد</span>
+</button>
+</div>
+<!-- Menu Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-card-gap">
+<!-- Dish Card 1 -->
+<article class="bg-surface-card rounded-2xl p-4 premium-shadow border border-transparent card-hover transition-all duration-300 group flex flex-col h-full relative overflow-hidden">
+<div class="absolute top-6 left-6 z-10 flex gap-2">
+<div class="bg-surface-card/90 backdrop-blur-sm px-3 py-1 rounded-full border border-success-soft shadow-sm flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-success-deep"></div>
+<span class="font-label-sm text-label-sm text-on-surface">متاح</span>
+</div>
+</div>
+<div class="w-full h-48 rounded-xl overflow-hidden mb-4 relative bg-surface-container">
+<img alt="Dish Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A meticulously plated high-end appetizer featuring seared scallops with a delicate herb garnish, resting on a white ceramic plate. Professional studio lighting, soft shadows, pristine fine dining aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS1bk3NiyBUkSIS5gWJMu69cuUsxX8rOVw1EX2TP1bOrtarR4OlajUr9fOFFmPjM3muwHOQUdLZ4jc74YxY4RcMpVxnyJWDan-Tc32qJCqi678ddENw0p7I9hMnhrEa_IQ9HnyxhK-2rHtUokJBAbkNvMGE0FHtvhs-OgNfAz0ocV8mBykeZ-mxd7Qa_7wJH3lqo4zz2yy1iIRbczr_gz3A7GPBncFngZogpK9rzxjhVdqeMSyHCqWoA">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold line-clamp-1">سلطة الكينوا الملكية</h3>
+<span class="font-headline-md text-headline-md text-primary font-bold mr-2 whitespace-nowrap">85 ج.م</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mb-6 flex-grow">
+                    مزيج من الكينوا العضوية، الطماطم الكرزية، الخيار، مع صوص الليمون وزيت الزيتون البكر.
+                </p>
+<div class="flex justify-between items-center mt-auto pt-4 border-t border-surface-variant">
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-3 py-1 rounded-full">المقبلات</span>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-container-high hover:border-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit" style="font-variation-settings: 'FILL' 0;">edit</span>
+</button>
+</div>
+</article>
+<!-- Dish Card 2 (Sold Out) -->
+<article class="bg-surface-card rounded-2xl p-4 premium-shadow border border-transparent card-hover transition-all duration-300 group flex flex-col h-full relative overflow-hidden opacity-80">
+<div class="absolute top-6 left-6 z-10 flex gap-2">
+<div class="bg-alert-soft/90 backdrop-blur-sm px-3 py-1 rounded-full border border-alert-deep/20 shadow-sm flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-alert-deep"></div>
+<span class="font-label-sm text-label-sm text-on-error-container">نفذت الكمية</span>
+</div>
+</div>
+<div class="w-full h-48 rounded-xl overflow-hidden mb-4 relative bg-surface-container">
+<img alt="Dish Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale-[30%]" data-alt="A perfectly roasted filet mignon served with a smooth truffle potato purée and rich demi-glace. Plated on artisanal ceramic, warm directed lighting, luxurious restaurant vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbKSi6PYMWSj6ftLlxmJIAVV9Zyk7Q73MJBd-MCav7arTBmYAwd0dwjdczob6M7fGZYo5pdvBrVz3NQZ7qWQzm1HHJUGMAbHy6kyJovY2zlqb4EDxu3tleLGhAxR9FN9-RfQC1Q_Mf6dAZ2woKbM-1_QGg5D71PU7PHSf63s8atcT8yClc02EZeyJ2o_xyWC5X48S9Uu5eRPj9p-PdvlZFDId_XhL-yVpIwbYd-kGYW87IU3qMd43ruQ">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold line-clamp-1">فيليه مينيون الفاخر</h3>
+<span class="font-headline-md text-headline-md text-primary font-bold mr-2 whitespace-nowrap">450 ج.م</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mb-6 flex-grow">
+                    قطعة من لحم العجل الفاخر المشوي حسب الطلب، يقدم مع هريس البطاطس بصلصة الكمأة السريعة.
+                </p>
+<div class="flex justify-between items-center mt-auto pt-4 border-t border-surface-variant">
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-3 py-1 rounded-full">الأطباق الرئيسية</span>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-container-high hover:border-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit" style="font-variation-settings: 'FILL' 0;">edit</span>
+</button>
+</div>
+</article>
+<!-- Dish Card 3 -->
+<article class="bg-surface-card rounded-2xl p-4 premium-shadow border border-transparent card-hover transition-all duration-300 group flex flex-col h-full relative overflow-hidden">
+<div class="absolute top-6 left-6 z-10 flex gap-2">
+<div class="bg-surface-card/90 backdrop-blur-sm px-3 py-1 rounded-full border border-success-soft shadow-sm flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-success-deep"></div>
+<span class="font-label-sm text-label-sm text-on-surface">متاح</span>
+</div>
+</div>
+<div class="w-full h-48 rounded-xl overflow-hidden mb-4 relative bg-surface-container">
+<img alt="Dish Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A decadent dark chocolate fondant dessert with a molten center, dusted with powdered sugar, served with a delicate scoop of vanilla bean ice cream. Soft dramatic lighting, high contrast, fine dining presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA9i66gHaQKUqnq6QoaSt0f8IfJW-odx_WLyP9-DitnhSCSQ5M27bxwRu04yiE3KfSN_dzjoVOAE6k3s-c1OcpRwbFz9BqqtzmiSY7JLrVucV2tH0pi0KblUmBxTWwjKAKPGnpwMZ9rkSn-1a8eCfiJe2LgXJ4zclQNqJN9_QSlLq_pa0SIDj2t3Yg0lPK0IQ0S1eyb8WzpTCJr-4iY6yFcE3tkE3hTybgl7f6vfFmXMXkhHgrvWuuvg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold line-clamp-1">فوندان الشوكولاتة</h3>
+<span class="font-headline-md text-headline-md text-primary font-bold mr-2 whitespace-nowrap">120 ج.م</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mb-6 flex-grow">
+                    كيكة الشوكولاتة الداكنة الغنية مع قلب سائل دافئ، تقدم مع آيس كريم الفانيليا الطبيعي.
+                </p>
+<div class="flex justify-between items-center mt-auto pt-4 border-t border-surface-variant">
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-3 py-1 rounded-full">الحلويات</span>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-container-high hover:border-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit" style="font-variation-settings: 'FILL' 0;">edit</span>
+</button>
+</div>
+</article>
+</div>
+</main>
+</body></html>

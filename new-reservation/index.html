@@ -1,0 +1,464 @@
+<!DOCTYPE html><html class="light" dir="rtl" lang="ar" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>حجز ترابيزة جديدة - مطعم الذوق</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "surface-card": "#FFFFFF",
+                      "outline-variant": "#bfc9c4",
+                      "secondary-fixed-dim": "#f6bd62",
+                      "secondary": "#805600",
+                      "primary-fixed-dim": "#8fd4c1",
+                      "tertiary": "#602b1f",
+                      "on-secondary-fixed-variant": "#614000",
+                      "inverse-primary": "#8fd4c1",
+                      "on-error-container": "#93000a",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed-variant": "#005143",
+                      "surface-container-lowest": "#ffffff",
+                      "surface": "#faf9f6",
+                      "on-tertiary-fixed": "#380d05",
+                      "gold-light": "#FBF3E3",
+                      "background": "#faf9f6",
+                      "on-primary": "#ffffff",
+                      "success-soft": "#EAF6EF",
+                      "surface-tint": "#22695a",
+                      "tertiary-container": "#7c4134",
+                      "surface-bright": "#faf9f6",
+                      "on-surface": "#1a1c1a",
+                      "alert-soft": "#FFF0EE",
+                      "surface-variant": "#e3e2e0",
+                      "surface-container-low": "#f4f3f1",
+                      "primary-fixed": "#abf0dc",
+                      "on-tertiary-fixed-variant": "#6f372a",
+                      "on-secondary-fixed": "#281800",
+                      "inverse-surface": "#2f312f",
+                      "surface-container-high": "#e9e8e5",
+                      "on-secondary-container": "#775000",
+                      "inverse-on-surface": "#f2f1ee",
+                      "tertiary-fixed": "#ffdad3",
+                      "secondary-fixed": "#ffddaf",
+                      "outline": "#6f7975",
+                      "on-primary-container": "#8ed2bf",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#ffb4a4",
+                      "surface-container": "#efeeeb",
+                      "primary": "#004337",
+                      "alert-deep": "#E85C5C",
+                      "error-container": "#ffdad6",
+                      "surface-dim": "#dbdad7",
+                      "on-primary-fixed": "#002019",
+                      "primary-container": "#0f5c4d",
+                      "on-background": "#1a1c1a",
+                      "surface-container-highest": "#e3e2e0",
+                      "on-surface-variant": "#3f4945",
+                      "success-deep": "#2E9B5B",
+                      "secondary-container": "#ffc56a",
+                      "on-tertiary-container": "#ffb2a1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "gutter": "24px",
+                      "container-padding": "32px",
+                      "card-gap": "24px",
+                      "section-margin": "48px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "headline-md": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "label-sm": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "label-md": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "body-md": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "headline-lg": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "display": [
+                              "IBM Plex Sans Arabic"
+                      ],
+                      "body-lg": [
+                              "IBM Plex Sans Arabic"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display": [
+                              "40px",
+                              {
+                                      "lineHeight": "52px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        body { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+    </style>
+</head>
+<body class="bg-background min-h-screen flex items-center justify-center p-8">
+<!-- Main Container -->
+<main class="bg-surface-card w-full max-w-7xl rounded-2xl shadow-[0_4px_20px_rgba(15,92,77,0.15)] flex flex-col lg:flex-row overflow-hidden min-h-[800px]">
+<!-- Left Column: Reservation Form -->
+<section class="w-full lg:w-[400px] flex-shrink-0 border-l border-surface-variant flex flex-col">
+<!-- Header -->
+<header class="p-6 border-b border-surface-variant flex items-start justify-between">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface mb-2">حجز ترابيزة جديدة</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">اختر ترابيزة متاحة وأدخل بيانات الحجز</p>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</header>
+<!-- Image -->
+<div class="p-6 pb-0">
+<div class="w-full h-48 rounded-xl overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover" data-alt="A luxurious restaurant interior featuring elegant arched ceilings, plush green velvet seating, white marble tables, and warm ambient lighting. The atmosphere is sophisticated and inviting, with a modern classic aesthetic." src="https://lh3.googleusercontent.com/aida/AP1WRLthxRlrG5KnQyaH-SS18yySCmEi-benVZIN2KzIscXk3WNW_tIq94KFM4eqebBIl7Q4H6rwucAxRKqxyQuQGC4byzts8b6xQwC5viQo0OCNoiDC2QrR66nXnEtADecJyvfi5kMzsZXWdcFSrEo-vGQBlweu85a1zguGm9o0JFoItq9Xo36QEGBm-pW60Y3bXjWjAm-KPniHfREFPegvIig19klqndSZfC6hFo42EGJPKRdt6_GAzVS6ixSk">
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-4">
+<div class="flex items-center gap-2 text-white bg-black/30 backdrop-blur-sm px-3 py-1.5 rounded-lg">
+<span class="material-symbols-outlined text-sm">event_available</span>
+<span class="font-label-sm text-label-sm">ترابيزة متاحة</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Form -->
+<div class="p-6 flex-1 overflow-y-auto">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">person</span>
+                    بيانات الحجز
+                </h2>
+<form class="space-y-5">
+<!-- Table Number -->
+<div class="flex items-center gap-4">
+<label class="w-32 font-label-md text-label-md text-on-surface-variant shrink-0">رقم الترابيزة</label>
+<div class="relative flex-1">
+<select class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 appearance-none focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container text-on-surface font-body-md text-body-md">
+<option disabled="" selected="">اختر ترابيزة</option>
+<option value="1">ترابيزة 01</option>
+<option value="2">ترابيزة 02</option>
+<option value="4">ترابيزة 04</option>
+</select>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Customer Name -->
+<div class="flex items-center gap-4">
+<label class="w-32 font-label-md text-label-md text-on-surface-variant shrink-0">اسم العميل</label>
+<input class="w-full flex-1 bg-surface border border-outline-variant rounded-lg px-4 py-3 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/50" placeholder="اكتب اسم العميل" type="text">
+</div>
+<!-- Number of People -->
+<div class="flex items-center gap-4">
+<label class="w-32 font-label-md text-label-md text-on-surface-variant shrink-0">عدد الأشخاص</label>
+<div class="flex-1 flex items-center bg-surface border border-outline-variant rounded-lg overflow-hidden h-[48px]">
+<button class="w-12 h-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<input class="w-full h-full text-center border-none bg-transparent focus:ring-0 text-on-surface font-body-md text-body-md font-medium px-0" type="text" value="2">
+<button class="w-12 h-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+<!-- Phone Number -->
+<div class="flex items-center gap-4">
+<label class="w-32 font-label-md text-label-md text-on-surface-variant shrink-0">رقم الهاتف</label>
+<input class="w-full flex-1 bg-surface border border-outline-variant rounded-lg px-4 py-3 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/50" dir="ltr" placeholder="مثال: 01012345678" type="tel">
+</div>
+<!-- Notes -->
+<div class="flex items-start gap-4">
+<label class="w-32 font-label-md text-label-md text-on-surface-variant shrink-0 pt-3">ملاحظات (اختياري)</label>
+<div class="relative flex-1">
+<textarea class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/50 resize-none" placeholder="أي ملاحظات إضافية..." rows="3"></textarea>
+<span class="material-symbols-outlined absolute left-4 bottom-4 text-on-surface-variant pointer-events-none text-xl">edit</span>
+</div>
+</div>
+</form>
+</div>
+<!-- Footer Actions -->
+<footer class="p-6 border-t border-surface-variant flex gap-4 mt-auto bg-surface-card">
+<button class="flex-1 h-[48px] rounded-lg border border-outline-variant text-on-surface font-label-md text-label-md font-medium hover:bg-surface transition-colors flex items-center justify-center">
+                    إلغاء
+                </button>
+<button class="flex-[2] h-[48px] rounded-lg bg-primary-container text-white font-label-md text-label-md font-medium hover:bg-primary transition-colors flex items-center justify-center gap-2">
+                    تأكيد الحجز
+                    <span class="material-symbols-outlined text-xl">check</span>
+</button>
+</footer>
+</section>
+<!-- Right Column: Table Selection -->
+<section class="flex-1 flex flex-col bg-surface-bright">
+<!-- Header & Status -->
+<header class="p-8 pb-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-2xl bg-gold-light flex items-center justify-center border border-[#F2E5D0]">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain" alt="أيقونة طاولة">
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-1">اختر الترابيزة</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">اضغط على ترابيزة متاحة لتحديدها</p>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-card p-2 rounded-xl border border-surface-variant shadow-sm">
+<div class="flex items-center gap-2 px-4 py-2 rounded-lg bg-alert-soft">
+<span class="font-label-md text-label-md font-semibold text-error">محجوزة</span>
+<span class="material-symbols-outlined text-sm text-error">cancel</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 rounded-lg bg-success-soft">
+<span class="font-label-md text-label-md font-semibold text-success-deep">متاحة</span>
+<span class="material-symbols-outlined text-sm text-success-deep" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</header>
+<!-- Table Grid -->
+<div class="p-8 pt-4 flex-1 overflow-y-auto">
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+<!-- Table 01 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">01</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+<!-- Table 02 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">02</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+<!-- Table 03 (Reserved) -->
+<div class="bg-alert-soft rounded-xl p-5 border border-error/20 flex flex-col items-center justify-center text-center gap-2 relative overflow-hidden">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-error font-semibold">03</span>
+<div class="flex flex-col items-center gap-1 mt-1">
+<span class="font-label-sm text-label-sm font-bold text-error">محجوزة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">أحمد حسن</span>
+</div>
+</div>
+<!-- Table 04 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">04</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+<!-- Table 05 (Reserved) -->
+<div class="bg-alert-soft rounded-xl p-5 border border-error/20 flex flex-col items-center justify-center text-center gap-2 relative overflow-hidden">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-error font-semibold">05</span>
+<div class="flex flex-col items-center gap-1 mt-1">
+<span class="font-label-sm text-label-sm font-bold text-error">محجوزة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">محمد علي</span>
+</div>
+</div>
+<!-- Table 06 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">06</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+<!-- Table 07 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">07</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+<!-- Table 08 (Reserved) -->
+<div class="bg-alert-soft rounded-xl p-5 border border-error/20 flex flex-col items-center justify-center text-center gap-2 relative overflow-hidden">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-error font-semibold">08</span>
+<div class="flex flex-col items-center gap-1 mt-1">
+<span class="font-label-sm text-label-sm font-bold text-error">محجوزة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">سارة مصطفي</span>
+</div>
+</div>
+<!-- Table 09 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">09</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+<!-- Table 10 (Reserved) -->
+<div class="bg-alert-soft rounded-xl p-5 border border-error/20 flex flex-col items-center justify-center text-center gap-2 relative overflow-hidden">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-error font-semibold">10</span>
+<div class="flex flex-col items-center gap-1 mt-1">
+<span class="font-label-sm text-label-sm font-bold text-error">محجوزة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">أحمد حسن</span>
+</div>
+</div>
+<!-- Table 11 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">11</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+<!-- Table 12 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">12</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+<!-- Table 13 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">13</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+<!-- Table 14 (Reserved) -->
+<div class="bg-alert-soft rounded-xl p-5 border border-error/20 flex flex-col items-center justify-center text-center gap-2 relative overflow-hidden">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-error font-semibold">14</span>
+<div class="flex flex-col items-center gap-1 mt-1">
+<span class="font-label-sm text-label-sm font-bold text-error">محجوزة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">محمد علي</span>
+</div>
+</div>
+<!-- Table 15 (Available) -->
+<button class="bg-surface-card rounded-xl p-5 border-2 border-transparent hover:border-primary-container/30 transition-all flex flex-col items-center justify-center text-center gap-2 shadow-sm group">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-10 h-10 object-contain mx-auto" alt="طاولة">
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">15</span>
+<div class="flex items-center gap-1 text-success-deep mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm">متاحة</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Bottom Summary Panel -->
+<div class="p-8 pt-0">
+<div class="bg-surface rounded-2xl p-6 flex flex-col md:flex-row items-center justify-between border border-outline-variant gap-6">
+<!-- Selected Table -->
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full bg-gold-light flex items-center justify-center">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2T5NPzhXemLk7hHnur35xGIZHbyx78pzOdptO5Th_xSkivdTBDIOJJXeY7zSHrxZNyQgeEYY9_8JTnXZnWSQRzRk5rmexB5kAQ8tHQ8L897vNpmxmrGB_jnk2UU8SGYzOYKToQ-57Xn2ulFMRfcK6y0cAGUnmI4gkOrbNM9YjtT5qYtCXhcXFW5GVe2OUelTnnxZ3w1Mft1JE8-I0oy_7YVEF9TYu8yCjqIq08YvqVpWw4FsPNj5Iw" class="w-8 h-8 object-contain" alt="طاولة مختارة">
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">الترابيزة المحددة</p>
+<p class="font-headline-md text-headline-md text-on-surface font-semibold text-lg">لم يتم اختيار ترابيزة بعد</p>
+</div>
+</div>
+<!-- Divider (Desktop only) -->
+<div class="hidden md:block w-px h-12 bg-outline-variant"></div>
+<!-- Date & Time -->
+<div class="flex items-center gap-4">
+<div class="text-left">
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">تاريخ الحجز</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">الثلاثاء 20 مايو 2024</p>
+<p class="font-body-md text-body-md text-on-surface-variant">08:30 م</p>
+</div>
+<div class="w-14 h-14 rounded-full bg-gold-light flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl text-secondary">calendar_month</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+
+</body></html>

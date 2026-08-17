@@ -1,0 +1,174 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Login - Restaurant</title>
+<!-- Font Setup -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script data-purpose="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"IBM Plex Sans Arabic"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              bg: '#FAF9F6',
+              panel: '#FFFFFF',
+              green: '#114E3E', /* Adjusted slightly based on reference */
+              gold: '#B8860B', /* Adjusted slightly based on reference */
+              text: '#202522',
+              gray: '#4A4A4A',
+              border: '#E8E5DD'
+            }
+          },
+          boxShadow: {
+            'card': '0 25px 50px -12px rgba(0, 0, 0, 0.15)',
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles -->
+<style data-purpose="custom-utilities">
+    body {
+      background-color: theme('colors.brand.bg');
+      color: theme('colors.brand.text');
+    }
+    
+    .input-icon-wrapper {
+      position: relative;
+    }
+    
+    .input-icon-wrapper input {
+      padding-right: 3rem; /* Space for the right icon */
+    }
+    
+    .input-icon-right {
+      position: absolute;
+      right: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: theme('colors.brand.text');
+      pointer-events: none;
+    }
+
+    .input-icon-left {
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: theme('colors.brand.text');
+      cursor: pointer;
+    }
+
+    /* Minimalist scrollbar for a cleaner look if content overflows */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background-color: theme('colors.brand.border');
+      border-radius: 20px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 md:p-8 bg-brand-bg relative">
+<!-- Decorative subtle background pattern (optional, based on some references but kept clean here) -->
+<div class="absolute inset-0 z-0 pointer-events-none opacity-20 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiNDODk0M0UiIGZpbGwtb3BhY2l0eT0iMC4yIi8+PC9zdmc+')]"></div>
+<!-- BEGIN: Main Login Container -->
+<main class="w-full max-w-[1200px] bg-brand-panel rounded-3xl shadow-card overflow-hidden flex flex-col md:flex-row min-h-[750px] relative z-10" data-purpose="login-card">
+<!-- BEGIN: Left Side - Image -->
+<section class="hidden md:block md:w-1/2 relative bg-gray-200" data-purpose="image-panel">
+<img alt="Restaurant Interior" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLthxRlrG5KnQyaH-SS18yySCmEi-benVZIN2KzIscXk3WNW_tIq94KFM4eqebBIl7Q4H6rwucAxRKqxyQuQGC4byzts8b6xQwC5viQo0OCNoiDC2QrR66nXnEtADecJyvfi5kMzsZXWdcFSrEo-vGQBlweu85a1zguGm9o0JFoItq9Xo36QEGBm-pW60Y3bXjWjAm-KPniHfREFPegvIig19klqndSZfC6hFo42EGJPKRdt6_GAzVS6ixSk">
+<!-- Overlay to slightly soften the image and integrate it better, optional -->
+<div class="absolute inset-0 bg-black/10"></div>
+</section>
+<!-- END: Left Side - Image -->
+<!-- BEGIN: Right Side - Form Panel -->
+<section class="w-full md:w-1/2 p-8 md:p-16 flex flex-col justify-center items-center relative" data-purpose="form-panel">
+<div class="w-full max-w-[400px] mx-auto">
+<!-- BEGIN: Header Section (Logo & Titles) -->
+<header class="text-center mb-10 flex flex-col items-center">
+<!-- Logo -->
+<div class="w-28 h-28 rounded-full border border-brand-gold p-1 flex items-center justify-center mb-6 overflow-hidden">
+<img alt="Restaurant Logo" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida/AP1WRLvXY2hxOJfG4pSH0d3jezCzmbuThAfQILu1On_tFwjBeBKxrOsXCJN0slqiYHOqNnSPazQx-9f-LuelOac0VgO4loEQdZ_ncfLf1o4MlsVvmfpIpjtlxp1cuS8eQ4R6nlfO401E-tOe-wJVvV-1nH0Wd-p3TG-EY5O6MrVmx8BqY667mCMbO1G_KDXg64rpbR11BD8IHom_fUGlQwwi0GT_1_EC-X9M9anHeTRzvBfavt9nF7h79jXuMYk">
+</div>
+<!-- Title -->
+<h1 class="text-4xl font-bold text-brand-green mb-4">مطعم الذوق</h1>
+<!-- Subtitle with Decorative Elements -->
+<div class="flex items-center justify-center gap-4 w-full">
+<svg class="w-12 h-4 text-brand-gold" fill="none" viewBox="0 0 50 16" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 8h48M35 1l7 7-7 7M15 1l-7 7 7 7" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+<h2 class="text-lg text-brand-gray font-medium whitespace-nowrap">نظام حجز التراييزات</h2>
+<svg class="w-12 h-4 text-brand-gold" fill="none" viewBox="0 0 50 16" xmlns="http://www.w3.org/2000/svg">
+<path d="M49 8H1M15 15L8 8l7-7M35 15l7-7-7-7" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+</div>
+</header>
+<!-- END: Header Section -->
+<!-- BEGIN: Greeting -->
+<div class="text-center mb-8">
+<h3 class="text-[22px] font-bold text-brand-gold mb-2">مرحباً بك مجدداً</h3>
+<p class="text-brand-gray text-sm">قم بتسجيل الدخول للوصول إلى حسابك</p>
+</div>
+<!-- END: Greeting -->
+<!-- BEGIN: Login Form -->
+<form action="#" class="space-y-5" data-purpose="login-form" method="POST">
+<!-- Username Input -->
+<div class="input-icon-wrapper">
+<svg class="w-5 h-5 input-icon-right" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<input class="w-full h-12 pl-4 pr-11 bg-transparent border border-brand-border rounded-lg text-brand-text focus:ring-1 focus:ring-brand-green focus:border-brand-green transition-all placeholder:text-brand-gray/60 text-sm" id="username" name="username" placeholder="اسم المستخدم" required="" type="text">
+</div>
+<!-- Password Input -->
+<div class="input-icon-wrapper">
+<svg class="w-5 h-5 input-icon-right" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<input class="w-full h-12 pl-10 pr-11 bg-transparent border border-brand-border rounded-lg text-brand-text focus:ring-1 focus:ring-brand-green focus:border-brand-green transition-all placeholder:text-brand-gray/60 text-sm" id="password" name="password" placeholder="كلمة المرور" required="" type="password">
+<!-- Eye Icon (Toggle Visibility) -->
+<button class="input-icon-left hover:text-brand-green transition-colors focus:outline-none" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+<path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</button>
+</div>
+<!-- Options Row: Remember Me & Forgot Password -->
+<div class="flex items-center justify-between pt-1">
+<div class="text-sm">
+<a class="font-medium text-brand-gold hover:text-yellow-600 transition-colors" href="#">
+                نسيت كلمة المرور؟
+              </a>
+</div>
+<div class="flex items-center">
+<label class="block text-sm text-brand-gray cursor-pointer mr-2" for="remember-me">
+                تذكرني
+              </label>
+<input class="h-4 w-4 rounded border-brand-border text-brand-green focus:ring-brand-green" id="remember-me" name="remember-me" type="checkbox">
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-6">
+<button class="w-full flex justify-center py-3.5 px-4 border border-transparent rounded-lg shadow-sm text-base font-medium text-white bg-brand-green hover:bg-emerald-900 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-green transition-all" type="submit">
+              تسجيل الدخول
+            </button>
+</div>
+</form>
+<!-- END: Login Form -->
+</div>
+</section>
+<!-- END: Right Side - Form Panel -->
+</main>
+<!-- END: Main Login Container -->
+</body></html>

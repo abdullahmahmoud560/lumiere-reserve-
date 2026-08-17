@@ -1,0 +1,323 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>إعدادات النظام | مطعم الذوق</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#ffb2a1",
+                        "secondary-fixed": "#ffddaf",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#22695a",
+                        "inverse-on-surface": "#f2f1ee",
+                        "on-secondary-fixed-variant": "#614000",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#7c4134",
+                        "on-primary-fixed": "#002019",
+                        "success-soft": "#EAF6EF",
+                        "surface-dim": "#dbdad7",
+                        "primary-fixed": "#abf0dc",
+                        "gold-light": "#FBF3E3",
+                        "alert-soft": "#FFF0EE",
+                        "on-surface": "#1a1c1a",
+                        "on-secondary-container": "#775000",
+                        "on-primary-container": "#8ed2bf",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#005143",
+                        "tertiary-fixed": "#ffdad3",
+                        "surface-container": "#efeeeb",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#8fd4c1",
+                        "tertiary-fixed-dim": "#ffb4a4",
+                        "success-deep": "#2E9B5B",
+                        "surface-card": "#FFFFFF",
+                        "surface-variant": "#e3e2e0",
+                        "on-surface-variant": "#3f4945",
+                        "alert-deep": "#E85C5C",
+                        "primary-container": "#0f5c4d",
+                        "tertiary": "#602b1f",
+                        "inverse-surface": "#2f312f",
+                        "surface-container-high": "#e9e8e5",
+                        "on-secondary-fixed": "#281800",
+                        "inverse-primary": "#8fd4c1",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#380d05",
+                        "on-background": "#1a1c1a",
+                        "surface-container-highest": "#e3e2e0",
+                        "background": "#faf9f6",
+                        "secondary-container": "#ffc56a",
+                        "secondary-fixed-dim": "#f6bd62",
+                        "secondary": "#805600",
+                        "outline": "#6f7975",
+                        "on-tertiary-fixed-variant": "#6f372a",
+                        "primary": "#004337",
+                        "outline-variant": "#bfc9c4",
+                        "surface": "#faf9f6",
+                        "surface-bright": "#faf9f6",
+                        "surface-container-low": "#f4f3f1",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-padding": "32px",
+                        "gutter": "24px",
+                        "card-gap": "24px",
+                        "section-margin": "48px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["IBM Plex Sans Arabic"],
+                        "headline-md": ["IBM Plex Sans Arabic"],
+                        "body-md": ["IBM Plex Sans Arabic"],
+                        "headline-lg": ["IBM Plex Sans Arabic"],
+                        "label-sm": ["IBM Plex Sans Arabic"],
+                        "label-md": ["IBM Plex Sans Arabic"],
+                        "display": ["IBM Plex Sans Arabic"],
+                        "body-lg": ["IBM Plex Sans Arabic"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "display": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    },
+                    "boxShadow": {
+                        "soft-elevation": "0 4px 20px rgba(15, 92, 77, 0.15)"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+        
+        /* Custom Input Styling */
+        .premium-input {
+            background-color: #faf9f6; /* background */
+            border: 1px solid #bfc9c4; /* outline-variant */
+            transition: all 0.2s ease-in-out;
+        }
+        .premium-input:focus {
+            outline: none;
+            border-color: #004337; /* primary */
+            box-shadow: 0 0 0 1px #004337;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased h-screen overflow-hidden flex">
+<!-- JSON: SideNavBar -->
+<nav class="hidden md:flex bg-surface-container-lowest dark:bg-surface-container-low docked right-0 h-full w-72 border-l border-outline-variant dark:border-outline shadow-sm dark:shadow-none fixed right-0 top-0 h-full flex flex-col p-6 z-50 overflow-y-auto">
+<!-- Header -->
+<div class="mb-10 flex flex-col items-center">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-4 overflow-hidden border-2 border-primary-container">
+<img alt="صورة الملف الشخصي للمدير" class="w-full h-full object-cover" data-alt="A professional headshot of a restaurant manager in a high-end dining setting. The lighting is soft and flattering, highlighting a crisp, clean appearance. The background is slightly blurred, showing elements of a modern, minimalist restaurant interior with subtle green and gold accents. The mood is welcoming and competent." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ128FpDTAs1XYkIBca0I4QsP-kW83WvdEQ8F5d4dFouD5RIOjx9HwZ1flZmDjzlXNuS33Y4oHGI9DKM-krNcM8fLub_iZqJndoT8Ey4yUNRKCWTR_NCAnfoRM3KJHWVyCNorrDQG0_QJ5UimI1wGzN6MmNS94DUiH3UOPW6B9-RthfIGboKQI33wiL12o5WYgFebC7qYJNDuxbb1hPtBofwRj_ZaHjmO9pwhlR6OXZ8uJPsZQ4UcZ6g">
+</div>
+<h1 class="font-headline-lg text-headline-lg font-semibold text-primary dark:text-primary-fixed text-center w-full truncate">مطعم الذوق</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 text-center w-full truncate">إدارة المطعم</p>
+</div>
+<!-- Navigation Links -->
+<div class="flex-1 space-y-2">
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl px-4 py-3 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">dashboard</span>
+<span class="font-label-md text-label-md">لوحة التحكم</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl px-4 py-3 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">table_restaurant</span>
+<span class="font-label-md text-label-md">الطاولات</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl px-4 py-3 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">event_available</span>
+<span class="font-label-md text-label-md">الحجوزات</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl px-4 py-3 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">history</span>
+<span class="font-label-md text-label-md">سجل النشاط</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl px-4 py-3 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">assessment</span>
+<span class="font-label-md text-label-md">التقارير</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl px-4 py-3 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">groups</span>
+<span class="font-label-md text-label-md">النادلين</span>
+</a>
+<a class="flex items-center gap-4 bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-xl px-4 py-3 font-semibold scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-[24px] icon-fill">settings</span>
+<span class="font-label-md text-label-md">الإعدادات</span>
+</a>
+</div>
+<!-- CTA & Footer -->
+<div class="mt-8 space-y-4">
+<button class="w-full h-12 bg-primary-container text-on-primary-container rounded-xl font-label-md text-label-md flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">add</span>
+                حجز جديد
+            </button>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl px-4 py-3 transition-colors mt-auto" href="#">
+<span class="material-symbols-outlined text-[24px]">logout</span>
+<span class="font-label-md text-label-md">تسجيل الخروج</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 mr-0 md:mr-72 flex flex-col h-full bg-background relative z-0">
+<!-- JSON: TopAppBar -->
+<header class="bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant dark:border-outline flat no shadows fixed top-0 left-0 right-0 md:right-72 flex justify-between items-center px-8 h-20 z-40">
+<!-- Title -->
+<div class="flex items-center gap-4">
+<h2 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">إعدادات النظام</h2>
+</div>
+<!-- Search & Actions -->
+<div class="flex items-center gap-6">
+<!-- Search (on left as per JSON) -->
+<div class="relative hidden sm:block w-64">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full pl-4 pr-10 py-2 rounded-full premium-input font-body-md text-body-md" placeholder="بحث في الإعدادات..." type="text">
+</div>
+<!-- Secondary Action -->
+<button class="text-secondary font-label-md text-label-md hover:text-primary transition-colors hidden lg:block">عرض المتجر</button>
+<!-- Icon Actions -->
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Scrollable Content Area -->
+<div class="flex-1 overflow-y-auto pt-28 px-4 md:px-12 lg:px-container-padding pb-section-margin">
+<div class="max-w-6xl mx-auto space-y-card-gap">
+<!-- Settings Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-card-gap">
+<!-- Restaurant Profile (Takes up more space) -->
+<div class="col-span-1 lg:col-span-8 bg-surface-card rounded-xl shadow-soft-elevation p-6 border border-surface-container-highest">
+<div class="flex items-center justify-between mb-8 border-b border-surface-container pb-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">ملف المطعم</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">المعلومات الأساسية والهوية البصرية.</p>
+</div>
+<span class="material-symbols-outlined text-primary text-3xl">storefront</span>
+</div>
+<div class="space-y-6">
+<!-- Logo Upload -->
+<div class="flex items-center gap-6">
+<div class="w-24 h-24 rounded-xl border-2 border-dashed border-outline-variant bg-surface-container flex flex-col items-center justify-center cursor-pointer hover:border-primary hover:bg-success-soft transition-all relative overflow-hidden group">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">add_photo_alternate</span>
+<span class="font-label-sm text-label-sm text-outline mt-2 group-hover:text-primary transition-colors">رفع شعار</span>
+</div>
+<div class="flex-1">
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">الشعار الحالي للمطعم. يُنصح باستخدام صورة بخلفية شفافة (PNG) بأبعاد 512x512 بكسل.</p>
+<button class="h-10 px-4 rounded-lg border border-outline font-label-md text-label-md text-on-surface hover:bg-surface-container-high transition-colors">إزالة الشعار</button>
+</div>
+</div>
+<!-- Input Fields -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface block">اسم المطعم</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline">restaurant</span>
+<input class="w-full pl-4 pr-10 py-3 rounded-lg premium-input font-body-md text-body-md" type="text" value="مطعم الذوق">
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface block">رقم الهاتف الأساسي</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline">call</span>
+<input class="w-full px-4 text-right py-3 rounded-lg premium-input font-body-md text-body-md" dir="ltr" type="tel" value="+966 50 123 4567">
+</div>
+</div>
+<div class="space-y-2 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface block">العنوان</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3 top-4 text-outline">location_on</span>
+<textarea class="w-full pl-4 pr-10 py-3 rounded-lg premium-input font-body-md text-body-md resize-none" rows="2">شارع التحلية، منطقة العليا، الرياض</textarea>
+</div>
+</div>
+</div>
+<div class="flex justify-end pt-4 border-t border-surface-container">
+<button class="h-12 px-8 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-fixed-variant transition-colors shadow-sm">حفظ التغييرات</button>
+</div>
+</div>
+</div>
+<!-- Side Panel: System Prefs & Security -->
+<div class="col-span-1 lg:col-span-4 flex flex-col gap-card-gap">
+<!-- System Preferences -->
+<div class="bg-surface-card rounded-xl shadow-soft-elevation p-6 border border-surface-container-highest flex-1">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary text-2xl">tune</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">تفضيلات النظام</h3>
+</div>
+<div class="space-y-5">
+<!-- Lang -->
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface block">لغة الواجهة</label>
+<div class="relative">
+<select class="w-full pl-10 pr-4 py-3 rounded-lg premium-input font-body-md text-body-md appearance-none">
+<option selected="" value="ar">العربية (Arabic)</option>
+<option value="en">English (الإنجليزية)</option>
+</select>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none">language</span>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Toggles -->
+<div class="space-y-4 pt-2">
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">إشعارات الحجز الجديد</span>
+<div class="relative">
+<input checked="" class="sr-only peer" type="checkbox">
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">تنبيهات انخفاض المخزون</span>
+<div class="relative">
+<input checked="" class="sr-only peer" type="checkbox">
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Security / Account Settings -->
+<div class="bg-surface-card rounded-xl shadow-soft-elevation p-6 border border-surface-container-highest">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-error text-2xl">security</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">إعدادات الحساب</h3>
+</div>
+<button class="w-full h-12 border border-outline text-on-surface rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-surface-container-high transition-colors mb-3">
+<span class="material-symbols-outlined">key</span>
+                                تغيير كلمة المرور
+                            </button>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center">آخر تغيير منذ ٣ أشهر</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

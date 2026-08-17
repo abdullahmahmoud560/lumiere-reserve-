@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>تسجيل الدخول - مطعم الذوق</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "on-tertiary-container": "#ffb2a1",
+                            "secondary-fixed": "#ffddaf",
+                            "on-tertiary": "#ffffff",
+                            "surface-tint": "#22695a",
+                            "inverse-on-surface": "#f2f1ee",
+                            "on-secondary-fixed-variant": "#614000",
+                            "error": "#ba1a1a",
+                            "tertiary-container": "#7c4134",
+                            "on-primary-fixed": "#002019",
+                            "success-soft": "#EAF6EF",
+                            "surface-dim": "#dbdad7",
+                            "primary-fixed": "#abf0dc",
+                            "gold-light": "#FBF3E3",
+                            "alert-soft": "#FFF0EE",
+                            "on-surface": "#1a1c1a",
+                            "on-secondary-container": "#775000",
+                            "on-primary-container": "#8ed2bf",
+                            "surface-container-lowest": "#ffffff",
+                            "on-primary-fixed-variant": "#005143",
+                            "tertiary-fixed": "#ffdad3",
+                            "surface-container": "#efeeeb",
+                            "on-primary": "#ffffff",
+                            "on-error": "#ffffff",
+                            "on-error-container": "#93000a",
+                            "primary-fixed-dim": "#8fd4c1",
+                            "tertiary-fixed-dim": "#ffb4a4",
+                            "success-deep": "#2E9B5B",
+                            "surface-card": "#FFFFFF",
+                            "surface-variant": "#e3e2e0",
+                            "on-surface-variant": "#3f4945",
+                            "alert-deep": "#E85C5C",
+                            "primary-container": "#0f5c4d",
+                            "tertiary": "#602b1f",
+                            "inverse-surface": "#2f312f",
+                            "surface-container-high": "#e9e8e5",
+                            "on-secondary-fixed": "#281800",
+                            "inverse-primary": "#8fd4c1",
+                            "error-container": "#ffdad6",
+                            "on-tertiary-fixed": "#380d05",
+                            "on-background": "#1a1c1a",
+                            "surface-container-highest": "#e3e2e0",
+                            "background": "#faf9f6",
+                            "secondary-container": "#ffc56a",
+                            "secondary-fixed-dim": "#f6bd62",
+                            "secondary": "#805600",
+                            "outline": "#6f7975",
+                            "on-tertiary-fixed-variant": "#6f372a",
+                            "primary": "#004337",
+                            "outline-variant": "#bfc9c4",
+                            "surface": "#faf9f6",
+                            "surface-bright": "#faf9f6",
+                            "surface-container-low": "#f4f3f1",
+                            "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "container-padding": "32px",
+                            "gutter": "24px",
+                            "card-gap": "24px",
+                            "section-margin": "48px",
+                            "base": "8px"
+                    },
+                    "fontFamily": {
+                            "headline-lg-mobile": ["IBM Plex Sans Arabic"],
+                            "headline-md": ["IBM Plex Sans Arabic"],
+                            "body-md": ["IBM Plex Sans Arabic"],
+                            "headline-lg": ["IBM Plex Sans Arabic"],
+                            "label-sm": ["IBM Plex Sans Arabic"],
+                            "label-md": ["IBM Plex Sans Arabic"],
+                            "display": ["IBM Plex Sans Arabic"],
+                            "body-lg": ["IBM Plex Sans Arabic"]
+                    },
+                    "fontSize": {
+                            "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                            "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                            "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                            "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                            "display": ["40px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .custom-shadow {
+            box-shadow: 0 4px 20px rgba(15, 92, 77, 0.15);
+        }
+        .input-focus-border:focus-within {
+            border-color: #0f5c4d;
+        }
+    </style>
+</head>
+<body class="bg-background min-h-screen flex items-center justify-center p-gutter">
+<main class="w-full max-w-md">
+<div class="text-center mb-10">
+<h1 class="font-display text-display text-primary mb-2">مطعم الذوق</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">نظام إدارة المطعم الفاخر</p>
+</div>
+<div class="bg-surface-card rounded-[16px] custom-shadow p-8 w-full">
+<form action="#" class="space-y-6" method="POST">
+<div class="text-center mb-8">
+<h2 class="font-headline-md text-headline-md text-on-surface">تسجيل الدخول</h2>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-2" for="username">اسم المستخدم</label>
+<div class="relative input-focus-border border border-success-soft rounded-lg bg-background transition-colors duration-200">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="person">person</span>
+</div>
+<input class="block w-full pl-3 pr-10 py-3 bg-transparent border-0 focus:ring-0 font-body-md text-body-md text-on-surface placeholder-outline-variant" id="username" name="username" placeholder="أدخل اسم المستخدم" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-2" for="password">كلمة المرور</label>
+<div class="relative input-focus-border border border-success-soft rounded-lg bg-background transition-colors duration-200">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="lock">lock</span>
+</div>
+<input class="block w-full pl-3 pr-10 py-3 bg-transparent border-0 focus:ring-0 font-body-md text-body-md text-on-surface placeholder-outline-variant" id="password" name="password" placeholder="أدخل كلمة المرور" type="password"/>
+</div>
+</div>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center">
+<input class="h-4 w-4 text-primary focus:ring-primary border-outline-variant rounded bg-background" id="remember-me" name="remember-me" type="checkbox"/>
+<label class="mr-2 block font-label-md text-label-md text-on-surface-variant" for="remember-me">
+                            تذكرني
+                        </label>
+</div>
+<div class="text-sm">
+<a class="font-label-md text-label-md text-primary hover:text-primary-fixed-dim transition-colors" href="#">هل نسيت كلمة المرور؟</a>
+</div>
+</div>
+<div class="pt-4">
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm font-label-md text-label-md font-semibold text-on-primary bg-primary-container hover:bg-primary transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary h-[48px] items-center" type="submit">
+                        تسجيل الدخول
+                    </button>
+</div>
+</form>
+</div>
+<div class="mt-8 text-center font-label-sm text-label-sm text-outline">
+            © 2024 مطعم الذوق. جميع الحقوق محفوظة.
+        </div>
+</main>
+</body></html>
